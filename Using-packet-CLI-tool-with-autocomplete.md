@@ -1,0 +1,1 @@
+Using packet CLI tool with autocomplete
