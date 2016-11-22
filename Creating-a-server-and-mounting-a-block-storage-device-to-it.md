@@ -1,0 +1,1 @@
+Creating a server and mounting a block storage device to it.
