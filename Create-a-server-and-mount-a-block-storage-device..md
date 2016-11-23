@@ -1,5 +1,3 @@
-# Creating a server and mounting a block storage device.
-
 ## Goals
 - Create a server on packet.net
 - Create a block storage volume
